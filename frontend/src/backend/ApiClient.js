@@ -4,14 +4,26 @@ import { ErrorHandler } from './ErrorHandler';
 export class ApiClient {
   constructor(baseURL = import.meta.env.VITE_API_URL) {
     this.client = axios.create({ baseURL });
+
+    this.client.interceptors.request.use((config) => {
+      const token = localStorage.getItem('token');
+      if (token) {
+        config.headers.Authorization = `Bearer ${token}`;
+      }
+      return config;
+    });
+
     this.client.interceptors.response.use(
       (res) => res.data,
-      (err) => { throw ErrorHandler.handle(err); }
+      (err) => {
+        if (err.response?.status === 401) {
+          localStorage.removeItem('token');
+          localStorage.removeItem('user');
+          window.location.href = '/login';
+        }
+        throw ErrorHandler.handle(err);
+      }
     );
-  }
-
-  setToken(token) {
-    this.client.defaults.headers.common['Authorization'] = `Bearer ${token}`;
   }
 
   get(url, config) { return this.client.get(url, config); }

@@ -1,0 +1,20 @@
+{
+    "_id": {
+      "$oid": "697cd916f3e46b3a666f355f"
+    },
+    "fullName": "Javier Peralta",
+    "nickname": "Chinoy",
+    "age": 33,
+    "team": {
+      "$oid": "697cd180f3e46b3a666f3550"
+    },
+    "facePhoto": "",
+    "fullPhoto": "",
+    "createdAt": {
+      "$date": "2026-01-30T16:15:18.176Z"
+    },
+    "updatedAt": {
+      "$date": "2026-01-30T16:15:18.176Z"
+    },
+    "__v": 0
+}

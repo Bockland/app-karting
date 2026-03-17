@@ -1,0 +1,31 @@
+{
+    "_id": {
+      "$oid": "699ca49339ea8ca8b0f9021d"
+    },
+    "race": {
+      "$oid": "697cdad6f3e46b3a666f35af"
+    },
+    "pilot": {
+      "$oid": "69834e2faf93100c61de1e29"
+    },
+    "__v": 0,
+    "averageLap": "0:43.215",
+    "bestLap": "0:41.383",
+    "bonusPoints": 7,
+    "completedLaps": 20,
+    "createdAt": {
+      "$date": "2026-02-23T19:03:47.155Z"
+    },
+    "hasBestAverage": true,
+    "hasFastestLap": true,
+    "points": 16,
+    "position": 1,
+    "positionPoints": 9,
+    "scoreConfig": {
+      "$oid": "6984a56c6b71b52f2c2ea6dd"
+    },
+    "totalTime": "14:24.303",
+    "updatedAt": {
+      "$date": "2026-02-23T19:03:47.155Z"
+    }
+}

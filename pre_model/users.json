@@ -1,0 +1,15 @@
+{
+    "_id": {
+      "$oid": "697ccf81825f3fb45b822cda"
+    },
+    "email": "chinoy@gmail.com",
+    "password": "$2a$10$teRRhXiQOERkTWF4ynmaXuCOWAgkyWYgzkz0WvhtQM3QCU6AXi8YK",
+    "name": "Chinoy",
+    "createdAt": {
+      "$date": "2026-01-30T15:34:25.606Z"
+    },
+    "updatedAt": {
+      "$date": "2026-01-30T15:34:25.606Z"
+    },
+    "__v": 0
+}

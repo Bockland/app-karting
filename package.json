@@ -1,0 +1,14 @@
+{
+  "name": "app-karting",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -n backend,frontend -c blue,green \"yarn dev:backend\" \"yarn dev:frontend\"",
+    "dev:backend": "cd backend && NODE_ENV=development yarn dev",
+    "dev:frontend": "cd frontend && yarn dev",
+    "install:all": "cd backend && yarn install && cd ../frontend && yarn install"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

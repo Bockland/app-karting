@@ -1,0 +1,35 @@
+{
+    "_id": {
+      "$oid": "6984a56c6b71b52f2c2ea6dd"
+    },
+    "name": "Sistema SpeedPark 2026",
+    "description": "",
+    "positionPoints": {
+      "first": 25,
+      "second": 18,
+      "third": 15,
+      "fourth": 12,
+      "fifth": 10,
+      "sixth": 8,
+      "seventh": 6,
+      "eighth": 4,
+      "ninth": 2,
+      "tenth": 1
+    },
+    "fastestLapPoints": 1,
+    "bestAveragePoints": 1,
+    "isDefault": true,
+    "createdAt": {
+      "$date": "2026-02-05T14:13:00.124Z"
+    },
+    "updatedAt": {
+      "$date": "2026-02-05T14:13:03.602Z"
+    },
+    "__v": 0,
+    "podiumBonuses": {
+      "first": 5,
+      "second": 3,
+      "third": 1
+    },
+    "scoringSystem": "dynamic"
+}

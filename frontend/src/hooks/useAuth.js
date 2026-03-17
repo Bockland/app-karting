@@ -1,5 +1,5 @@
 import { useSelector, useDispatch } from 'react-redux';
-import { login, logout } from '@/store/auth/authSlice';
+import { login, register, logout, clearError } from '@/store/auth/authSlice';
 
 export const useAuth = () => {
   const dispatch = useDispatch();
@@ -12,6 +12,8 @@ export const useAuth = () => {
     error,
     isAuthenticated: !!token,
     login: (credentials) => dispatch(login(credentials)),
+    register: (data) => dispatch(register(data)),
     logout: () => dispatch(logout()),
+    clearError: () => dispatch(clearError()),
   };
 };

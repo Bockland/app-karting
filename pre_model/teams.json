@@ -1,0 +1,18 @@
+{
+    "_id": {
+      "$oid": "697cd180f3e46b3a666f3550"
+    },
+    "name": "Red Bull",
+    "color": "#e94560",
+    "logo": "",
+    "createdAt": {
+      "$date": "2026-01-30T15:42:56.184Z"
+    },
+    "updatedAt": {
+      "$date": "2026-02-03T15:08:28.266Z"
+    },
+    "__v": 0,
+    "primaryColor": "#121F47",
+    "secondaryColor": "#CC1E4B",
+    "tertiaryColor": "#ffd93d"
+}

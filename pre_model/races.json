@@ -1,0 +1,850 @@
+{
+    "_id": {
+      "$oid": "697cdad6f3e46b3a666f35af"
+    },
+    "date": {
+      "$date": "2026-01-27T00:00:00.000Z"
+    },
+    "name": "SpeedPark - Carrera 3",
+    "weather": "sunny",
+    "participants": [
+      {
+        "pilot": {
+          "$oid": "69834e2faf93100c61de1e29"
+        },
+        "position": 1,
+        "laps": [
+          {
+            "number": 1,
+            "time": "0:45.902"
+          },
+          {
+            "number": 2,
+            "time": "0:44.709"
+          },
+          {
+            "number": 3,
+            "time": "0:43.422"
+          },
+          {
+            "number": 4,
+            "time": "0:42.638"
+          },
+          {
+            "number": 5,
+            "time": "0:43.244"
+          },
+          {
+            "number": 6,
+            "time": "0:42.689"
+          },
+          {
+            "number": 7,
+            "time": "0:44.108"
+          },
+          {
+            "number": 8,
+            "time": "0:42.442"
+          },
+          {
+            "number": 9,
+            "time": "0:42.833"
+          },
+          {
+            "number": 10,
+            "time": "0:43.603"
+          },
+          {
+            "number": 11,
+            "time": "0:43.722"
+          },
+          {
+            "number": 12,
+            "time": "0:42.755"
+          },
+          {
+            "number": 13,
+            "time": "0:46.486"
+          },
+          {
+            "number": 14,
+            "time": "0:43.877"
+          },
+          {
+            "number": 15,
+            "time": "0:42.703"
+          },
+          {
+            "number": 16,
+            "time": "0:41.803"
+          },
+          {
+            "number": 17,
+            "time": "0:41.383"
+          },
+          {
+            "number": 18,
+            "time": "0:42.484"
+          },
+          {
+            "number": 19,
+            "time": "0:41.545"
+          },
+          {
+            "number": 20,
+            "time": "0:41.955"
+          }
+        ],
+        "bestLap": "0:41.383",
+        "totalTime": "14:24.303",
+        "averageLap": "0:43.215",
+        "completedLaps": 20
+      },
+      {
+        "pilot": {
+          "$oid": "69820a0a6ad130f1529a24d1"
+        },
+        "position": 2,
+        "laps": [
+          {
+            "number": 1,
+            "time": "0:45.832"
+          },
+          {
+            "number": 2,
+            "time": "0:42.835"
+          },
+          {
+            "number": 3,
+            "time": "0:42.704"
+          },
+          {
+            "number": 4,
+            "time": "0:43.315"
+          },
+          {
+            "number": 5,
+            "time": "0:43.071"
+          },
+          {
+            "number": 6,
+            "time": "0:43.045"
+          },
+          {
+            "number": 7,
+            "time": "0:44.077"
+          },
+          {
+            "number": 8,
+            "time": "0:42.692"
+          },
+          {
+            "number": 9,
+            "time": "0:43.261"
+          },
+          {
+            "number": 10,
+            "time": "0:42.840"
+          },
+          {
+            "number": 11,
+            "time": "0:43.657"
+          },
+          {
+            "number": 12,
+            "time": "0:42.886"
+          },
+          {
+            "number": 13,
+            "time": "0:44.168"
+          },
+          {
+            "number": 14,
+            "time": "0:44.631"
+          },
+          {
+            "number": 15,
+            "time": "0:42.407"
+          },
+          {
+            "number": 16,
+            "time": "0:42.682"
+          },
+          {
+            "number": 17,
+            "time": "0:42.818"
+          },
+          {
+            "number": 18,
+            "time": "0:42.562"
+          },
+          {
+            "number": 19,
+            "time": "0:43.613"
+          },
+          {
+            "number": 20,
+            "time": "0:43.971"
+          }
+        ],
+        "bestLap": "0:42.407",
+        "totalTime": "14:27.067",
+        "averageLap": "0:43.353",
+        "completedLaps": 20
+      },
+      {
+        "pilot": {
+          "$oid": "697cd916f3e46b3a666f355f"
+        },
+        "position": 3,
+        "laps": [
+          {
+            "number": 1,
+            "time": "0:44.986"
+          },
+          {
+            "number": 2,
+            "time": "0:43.593"
+          },
+          {
+            "number": 3,
+            "time": "0:44.827"
+          },
+          {
+            "number": 4,
+            "time": "0:43.382"
+          },
+          {
+            "number": 5,
+            "time": "0:43.406"
+          },
+          {
+            "number": 6,
+            "time": "0:46.717"
+          },
+          {
+            "number": 7,
+            "time": "0:43.892"
+          },
+          {
+            "number": 8,
+            "time": "0:44.176"
+          },
+          {
+            "number": 9,
+            "time": "0:47.407"
+          },
+          {
+            "number": 10,
+            "time": "0:45.657"
+          },
+          {
+            "number": 11,
+            "time": "0:44.675"
+          },
+          {
+            "number": 12,
+            "time": "0:43.949"
+          },
+          {
+            "number": 13,
+            "time": "0:47.470"
+          },
+          {
+            "number": 14,
+            "time": "0:44.509"
+          },
+          {
+            "number": 15,
+            "time": "0:44.602"
+          },
+          {
+            "number": 16,
+            "time": "0:45.356"
+          },
+          {
+            "number": 17,
+            "time": "0:43.505"
+          },
+          {
+            "number": 18,
+            "time": "0:45.468"
+          },
+          {
+            "number": 19,
+            "time": "0:46.393"
+          },
+          {
+            "number": 20,
+            "time": "0:00.000"
+          }
+        ],
+        "bestLap": "0:43.382",
+        "totalTime": "14:13.970",
+        "averageLap": "0:44.946",
+        "completedLaps": 19
+      },
+      {
+        "pilot": {
+          "$oid": "69820fddc64c833d7de3cf08"
+        },
+        "position": 4,
+        "laps": [
+          {
+            "number": 1,
+            "time": "0:49.532"
+          },
+          {
+            "number": 2,
+            "time": "0:44.285"
+          },
+          {
+            "number": 3,
+            "time": "0:43.997"
+          },
+          {
+            "number": 4,
+            "time": "0:43.975"
+          },
+          {
+            "number": 5,
+            "time": "0:44.015"
+          },
+          {
+            "number": 6,
+            "time": "0:44.600"
+          },
+          {
+            "number": 7,
+            "time": "0:44.215"
+          },
+          {
+            "number": 8,
+            "time": "0:45.527"
+          },
+          {
+            "number": 9,
+            "time": "0:44.914"
+          },
+          {
+            "number": 10,
+            "time": "0:44.708"
+          },
+          {
+            "number": 11,
+            "time": "0:43.865"
+          },
+          {
+            "number": 12,
+            "time": "0:43.118"
+          },
+          {
+            "number": 13,
+            "time": "0:43.509"
+          },
+          {
+            "number": 14,
+            "time": "0:42.703"
+          },
+          {
+            "number": 15,
+            "time": "0:43.321"
+          },
+          {
+            "number": 16,
+            "time": "0:46.876"
+          },
+          {
+            "number": 17,
+            "time": "0:45.367"
+          },
+          {
+            "number": 18,
+            "time": "0:46.987"
+          },
+          {
+            "number": 19,
+            "time": "0:46.212"
+          },
+          {
+            "number": 20,
+            "time": "0:00.000"
+          }
+        ],
+        "bestLap": "0:42.703",
+        "totalTime": "14:11.726",
+        "averageLap": "0:44.828",
+        "completedLaps": 19
+      },
+      {
+        "pilot": {
+          "$oid": "69821030c64c833d7de3cf26"
+        },
+        "position": 5,
+        "laps": [
+          {
+            "number": 1,
+            "time": "0:50.433"
+          },
+          {
+            "number": 2,
+            "time": "0:45.101"
+          },
+          {
+            "number": 3,
+            "time": "0:45.063"
+          },
+          {
+            "number": 4,
+            "time": "0:45.243"
+          },
+          {
+            "number": 5,
+            "time": "0:45.423"
+          },
+          {
+            "number": 6,
+            "time": "0:44.900"
+          },
+          {
+            "number": 7,
+            "time": "0:45.519"
+          },
+          {
+            "number": 8,
+            "time": "0:43.910"
+          },
+          {
+            "number": 9,
+            "time": "0:44.247"
+          },
+          {
+            "number": 10,
+            "time": "0:45.504"
+          },
+          {
+            "number": 11,
+            "time": "0:44.720"
+          },
+          {
+            "number": 12,
+            "time": "0:44.270"
+          },
+          {
+            "number": 13,
+            "time": "0:44.555"
+          },
+          {
+            "number": 14,
+            "time": "0:44.552"
+          },
+          {
+            "number": 15,
+            "time": "0:45.596"
+          },
+          {
+            "number": 16,
+            "time": "0:44.617"
+          },
+          {
+            "number": 17,
+            "time": "0:43.938"
+          },
+          {
+            "number": 18,
+            "time": "0:46.562"
+          },
+          {
+            "number": 19,
+            "time": "0:47.707"
+          },
+          {
+            "number": 20,
+            "time": "0:00.000"
+          }
+        ],
+        "bestLap": "0:43.910",
+        "totalTime": "14:21.860",
+        "averageLap": "0:45.361",
+        "completedLaps": 19
+      },
+      {
+        "pilot": {
+          "$oid": "698209d16ad130f1529a24c7"
+        },
+        "position": 6,
+        "laps": [
+          {
+            "number": 1,
+            "time": "0:52.502"
+          },
+          {
+            "number": 2,
+            "time": "0:45.677"
+          },
+          {
+            "number": 3,
+            "time": "0:45.323"
+          },
+          {
+            "number": 4,
+            "time": "0:44.729"
+          },
+          {
+            "number": 5,
+            "time": "0:43.941"
+          },
+          {
+            "number": 6,
+            "time": "0:45.663"
+          },
+          {
+            "number": 7,
+            "time": "0:44.294"
+          },
+          {
+            "number": 8,
+            "time": "0:44.228"
+          },
+          {
+            "number": 9,
+            "time": "0:44.654"
+          },
+          {
+            "number": 10,
+            "time": "0:47.205"
+          },
+          {
+            "number": 11,
+            "time": "0:47.673"
+          },
+          {
+            "number": 12,
+            "time": "0:47.875"
+          },
+          {
+            "number": 13,
+            "time": "0:43.366"
+          },
+          {
+            "number": 14,
+            "time": "0:44.945"
+          },
+          {
+            "number": 15,
+            "time": "0:44.333"
+          },
+          {
+            "number": 16,
+            "time": "0:44.408"
+          },
+          {
+            "number": 17,
+            "time": "0:43.935"
+          },
+          {
+            "number": 18,
+            "time": "0:44.398"
+          },
+          {
+            "number": 19,
+            "time": "0:45.661"
+          },
+          {
+            "number": 20,
+            "time": "0:00.000"
+          }
+        ],
+        "bestLap": "0:43.366",
+        "totalTime": "14:24.810",
+        "averageLap": "0:45.516",
+        "completedLaps": 19
+      },
+      {
+        "pilot": {
+          "$oid": "69834e3faf93100c61de1e33"
+        },
+        "position": 7,
+        "laps": [
+          {
+            "number": 1,
+            "time": "0:54.610"
+          },
+          {
+            "number": 2,
+            "time": "0:50.900"
+          },
+          {
+            "number": 3,
+            "time": "0:45.171"
+          },
+          {
+            "number": 4,
+            "time": "0:46.046"
+          },
+          {
+            "number": 5,
+            "time": "0:44.966"
+          },
+          {
+            "number": 6,
+            "time": "0:47.131"
+          },
+          {
+            "number": 7,
+            "time": "0:49.590"
+          },
+          {
+            "number": 8,
+            "time": "0:47.235"
+          },
+          {
+            "number": 9,
+            "time": "0:45.537"
+          },
+          {
+            "number": 10,
+            "time": "0:48.868"
+          },
+          {
+            "number": 11,
+            "time": "0:45.743"
+          },
+          {
+            "number": 12,
+            "time": "0:46.839"
+          },
+          {
+            "number": 13,
+            "time": "0:46.298"
+          },
+          {
+            "number": 14,
+            "time": "0:46.931"
+          },
+          {
+            "number": 15,
+            "time": "0:45.708"
+          },
+          {
+            "number": 16,
+            "time": "0:46.789"
+          },
+          {
+            "number": 17,
+            "time": "0:46.249"
+          },
+          {
+            "number": 18,
+            "time": "0:44.804"
+          },
+          {
+            "number": 19,
+            "time": "0:00.000"
+          },
+          {
+            "number": 20,
+            "time": "0:00.000"
+          }
+        ],
+        "bestLap": "0:44.804",
+        "totalTime": "14:09.415",
+        "averageLap": "0:47.190",
+        "completedLaps": 18
+      },
+      {
+        "pilot": {
+          "$oid": "69821017c64c833d7de3cf1c"
+        },
+        "position": 8,
+        "laps": [
+          {
+            "number": 1,
+            "time": "0:54.266"
+          },
+          {
+            "number": 2,
+            "time": "0:51.870"
+          },
+          {
+            "number": 3,
+            "time": "0:51.956"
+          },
+          {
+            "number": 4,
+            "time": "0:50.362"
+          },
+          {
+            "number": 5,
+            "time": "0:50.690"
+          },
+          {
+            "number": 6,
+            "time": "0:50.014"
+          },
+          {
+            "number": 7,
+            "time": "0:49.713"
+          },
+          {
+            "number": 8,
+            "time": "0:50.843"
+          },
+          {
+            "number": 9,
+            "time": "0:47.238"
+          },
+          {
+            "number": 10,
+            "time": "0:49.124"
+          },
+          {
+            "number": 11,
+            "time": "0:52.892"
+          },
+          {
+            "number": 12,
+            "time": "0:48.669"
+          },
+          {
+            "number": 13,
+            "time": "0:49.166"
+          },
+          {
+            "number": 14,
+            "time": "0:50.222"
+          },
+          {
+            "number": 15,
+            "time": "0:49.219"
+          },
+          {
+            "number": 16,
+            "time": "0:52.606"
+          },
+          {
+            "number": 17,
+            "time": "0:49.950"
+          },
+          {
+            "number": 18,
+            "time": "0:00.000"
+          },
+          {
+            "number": 19,
+            "time": "0:00.000"
+          },
+          {
+            "number": 20,
+            "time": "0:00.000"
+          }
+        ],
+        "bestLap": "0:47.238",
+        "totalTime": "14:18.800",
+        "averageLap": "0:50.518",
+        "completedLaps": 17
+      },
+      {
+        "pilot": {
+          "$oid": "69820fffc64c833d7de3cf12"
+        },
+        "position": 9,
+        "laps": [
+          {
+            "number": 1,
+            "time": "0:56.266"
+          },
+          {
+            "number": 2,
+            "time": "0:54.870"
+          },
+          {
+            "number": 3,
+            "time": "0:53.956"
+          },
+          {
+            "number": 4,
+            "time": "0:54.362"
+          },
+          {
+            "number": 5,
+            "time": "0:52.690"
+          },
+          {
+            "number": 6,
+            "time": "0:52.014"
+          },
+          {
+            "number": 7,
+            "time": "0:54.713"
+          },
+          {
+            "number": 8,
+            "time": "0:51.843"
+          },
+          {
+            "number": 9,
+            "time": "0:50.238"
+          },
+          {
+            "number": 10,
+            "time": "0:50.124"
+          },
+          {
+            "number": 11,
+            "time": "0:54.892"
+          },
+          {
+            "number": 12,
+            "time": "0:50.669"
+          },
+          {
+            "number": 13,
+            "time": "0:51.166"
+          },
+          {
+            "number": 14,
+            "time": "0:52.222"
+          },
+          {
+            "number": 15,
+            "time": "0:51.219"
+          },
+          {
+            "number": 16,
+            "time": "0:54.606"
+          },
+          {
+            "number": 17,
+            "time": "0:00.000"
+          },
+          {
+            "number": 18,
+            "time": "0:00.000"
+          },
+          {
+            "number": 19,
+            "time": "0:00.000"
+          },
+          {
+            "number": 20,
+            "time": "0:00.000"
+          }
+        ],
+        "bestLap": "0:50.124",
+        "totalTime": "14:05.850",
+        "averageLap": "0:52.866",
+        "completedLaps": 16
+      }
+    ],
+    "participantCount": 9,
+    "totalLaps": 20,
+    "status": "completed",
+    "createdAt": {
+      "$date": "2026-01-30T16:22:46.069Z"
+    },
+    "updatedAt": {
+      "$date": "2026-02-23T19:03:46.955Z"
+    },
+    "__v": 16
+}
